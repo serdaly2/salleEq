@@ -1,0 +1,21 @@
+{
+  "salles": [
+    { "code": "A100", "nom": "Amphithéâtre 100", "capacite": 250, "type": "amphi", "projecteur": 1 },
+    { "code": "TP1", "nom": "Salle de TP 1", "capacite": 40, "type": "TP", "projecteur": 0 },
+    { "code": "TP2", "nom": "Salle de TP 2", "capacite": 40, "type": "TP", "projecteur": 0 },
+    { "code": "R1", "nom": "Salle de réunion", "capacite": 15, "type": "réunion", "projecteur": 1 }
+  ],
+  "equipements": [
+    { "code": "VP1", "designation": "Vidéoprojecteur mobile 1", "etat": "disponible" },
+    { "code": "VP2", "designation": "Vidéoprojecteur mobile 2", "etat": "disponible" },
+    { "code": "SON1", "designation": "Kit de sonorisation", "etat": "disponible" }
+  ],
+  "utilisateurs": [
+    { "id": 1, "nom": "Prof. MBALLA", "role": "enseignant" },
+    { "id": 2, "nom": "Délégué FOTSO", "role": "délégué" },
+    { "id": 3, "nom": "Resp. ATANGANA", "role": "responsable" }
+  ],
+  "reservations": [
+    { "salle": "TP1", "utilisateur": 1, "date": "2026-12-14", "heure_debut": "08:00", "heure_fin": "10:00", "participants": 30, "motif": "TP (cas de test)", "statut": "validé" }
+  ]
+}

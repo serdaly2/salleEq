@@ -1,0 +1,145 @@
+/* Mobile-first, no framework. */
+:root {
+  --sunflower-yellow: #F5C542;
+  --aegean-blue: #1F5A94;
+  --olive-green: #78843A;
+  --santorini-white: #F7F5F0;
+  --texte: #263238;
+  --bord: #D8D5CB;
+  --danger: #A63D40;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: var(--santorini-white);
+  color: var(--texte);
+}
+header {
+  background: var(--aegean-blue);
+  color: #fff;
+  padding: 0.6rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+h1 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+h2 {
+  font-size: 1.05rem;
+}
+nav {
+  display: flex;
+  gap: 0.3rem;
+  overflow-x: auto;
+  padding: 0.4rem;
+  background: var(--santorini-white);
+  border-bottom: 1px solid var(--bord);
+}
+nav button {
+  white-space: nowrap;
+}
+nav button.on {
+  background: var(--olive-green);
+  color: #fff;
+}
+main {
+  padding: 0.7rem;
+  max-width: 760px;
+  margin: auto;
+}
+button {
+  padding: 0.5rem 0.8rem;
+  border: 1px solid var(--aegean-blue);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--aegean-blue);
+  font-size: 1rem;
+}
+button.primary {
+  background: var(--aegean-blue);
+  color: #fff;
+  border-color: var(--aegean-blue);
+}
+button.danger {
+  background: #fff;
+  color: var(--danger);
+  border-color: var(--danger);
+}
+input,
+select {
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 1px solid var(--bord);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--texte);
+  max-width: 100%;
+}
+label {
+  display: block;
+  margin: 0.4rem 0;
+}
+.card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 0.6rem;
+  margin: 0.4rem 0;
+  border-left: 4px solid var(--sunflower-yellow);
+  box-shadow: 0 1px 2px #0002;
+}
+.row {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.grow {
+  flex: 1;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background: #fff;
+}
+td,
+th {
+  border: 1px solid var(--bord);
+  padding: 0.3rem 0.4rem;
+  text-align: left;
+  font-size: 0.9rem;
+}
+th {
+  background: #EAF1F7;
+  color: var(--aegean-blue);
+}
+.late {
+  color: var(--danger);
+  font-weight: bold;
+}
+.ok {
+  color: var(--olive-green);
+  font-weight: bold;
+}
+.muted {
+  color: #666;
+  font-size: 0.85rem;
+}
+.scroll {
+  overflow-x: auto;
+}
+@media print {
+  .noprint,
+  nav,
+  header,
+  button {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+  }
+}

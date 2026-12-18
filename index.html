@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1F5A94">
+  <title>Réservation de salles</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="noprint">
+    <h1>Réservation de salles</h1>
+    <button id="installer" hidden>Installer</button>
+  </header>
+  <nav id="nav" class="noprint"></nav>
+  <main id="app">Chargement…</main>
+  
+  <script src="vendor/sql-wasm.js"></script>
+  <!-- type="module" lets us use import/export between our own files -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>
